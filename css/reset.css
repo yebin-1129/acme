@@ -48,3 +48,7 @@ a{
 img{
 	vertical-align: top;
 }
+button, input{
+	background: none;
+	border: none;
+}
