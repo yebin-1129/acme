@@ -169,10 +169,14 @@ hr {
   background: var(--super--light--gray);
 }
 
-.text-link{
+.text-link {
   text-decoration: underline;
   color: var(--primary);
 }
+section .header {
+  margin-bottom: calc(var(--base-unit) * 2);
+}
+
 /* 헤더 */
 body > header {
   background: var(--white);
@@ -204,6 +208,10 @@ header nav ul li:first-child {
   align-items: center;
   gap: var(--base-unit);
 }
+.slidecontainer li > p {
+  width: 700px;
+  text-align: center;
+}
 .slidewrapper button {
   width: 45px;
   height: 45px;
@@ -221,4 +229,12 @@ header nav ul li:first-child {
 }
 .slidewrapper button.next {
   right: 0;
+}
+
+/* CTA */
+.cta {
+  background: var(--c-t-a);
+}
+.cta h3 {
+  color: var(--white);
 }
